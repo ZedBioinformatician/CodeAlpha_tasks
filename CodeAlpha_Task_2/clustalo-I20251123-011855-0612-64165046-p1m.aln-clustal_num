@@ -1,0 +1,107 @@
+CLUSTAL O(1.2.4) multiple sequence alignment
+
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      MAEHHQPRVSFGSSPSGGGSSSSGSNTDIYGFPPENFSTDGLPEFDTKFLSDADLAAFIQ	60
+tr|A0A010RWV8|A0A010RWV8_PSEFL      ------------------------------------------------------------	0
+tr|A0A010YJI6|A0A010YJI6_9ACTN      ------------------------------------------------------------	0
+tr|A0A009T3H3|A0A009T3H3_ACIBA      ------------------------------------------------------------	0
+tr|A0A011LWM7|A0A011LWM7_9PAST      ------------------------------------------------------------	0
+                                                                                                
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      ALQAPDPLQSPDETTSLRSPGLRSQSSLDVTKRGSVYEDDREDPSAVAAAAAAAAGDVTA	120
+tr|A0A010RWV8|A0A010RWV8_PSEFL      ------------------------------------------------------------	0
+tr|A0A010YJI6|A0A010YJI6_9ACTN      ------------------------------------------------------------	0
+tr|A0A009T3H3|A0A009T3H3_ACIBA      ------------------------------------------------------------	0
+tr|A0A011LWM7|A0A011LWM7_9PAST      ------------------------------------------------------------	0
+                                                                                                
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      PGPGMLNHTYTNGGSGGGYNNGSATQSNMFITAQNDWAPVNQKISKRGSRRRRNRAKGAA	180
+tr|A0A010RWV8|A0A010RWV8_PSEFL      ------------------------------------------------------------	0
+tr|A0A010YJI6|A0A010YJI6_9ACTN      ------------------------------------------------------------	0
+tr|A0A009T3H3|A0A009T3H3_ACIBA      ------------------------------------------------------------	0
+tr|A0A011LWM7|A0A011LWM7_9PAST      ------------------------------------------------------------	0
+                                                                                                
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      EALLGTRTKDETREGIFYALLKWPMLFFVGAWLAGLALTYLYTRLYIWVYEHFVTWRGTR	240
+tr|A0A010RWV8|A0A010RWV8_PSEFL      ------------------------------------------------------------	0
+tr|A0A010YJI6|A0A010YJI6_9ACTN      ------------------------------------------------------------	0
+tr|A0A009T3H3|A0A009T3H3_ACIBA      ------------------------------------------------------------	0
+tr|A0A011LWM7|A0A011LWM7_9PAST      ------------------------------------------------------------	0
+                                                                                                
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      ERLRRSMRRTNNYRDWVVAAKELDSYLDRQRWKEENDFAYYDSKTVKRVWDQMRKCRQKA	300
+tr|A0A010RWV8|A0A010RWV8_PSEFL      ------------------------------------------------------------	0
+tr|A0A010YJI6|A0A010YJI6_9ACTN      ------------------------------------------------------------	0
+tr|A0A009T3H3|A0A009T3H3_ACIBA      ------------------------------------------------------------	0
+tr|A0A011LWM7|A0A011LWM7_9PAST      ------------------------------------------------------------	0
+                                                                                                
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      EAAENGETDDEGAQQADSKAASGKPAVEELHALLSACVKSNFVGVENPRLYSQTYYGTKN	360
+tr|A0A010RWV8|A0A010RWV8_PSEFL      ------------------------------------------------------------	0
+tr|A0A010YJI6|A0A010YJI6_9ACTN      ------------------------------------------------------------	0
+tr|A0A009T3H3|A0A009T3H3_ACIBA      ------------------------------------------------------------	0
+tr|A0A011LWM7|A0A011LWM7_9PAST      ------------------------------------------------------------	0
+                                                                                                
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      LVQNFIDEVERSIKFILSTKQLSMEEKRSIFKGMHANYGRTALCLSGGASFAYYHFGVIK	420
+tr|A0A010RWV8|A0A010RWV8_PSEFL      -----------------------MT-TTNAKPGGSDQRKPVALALQGGGMHGAFTWGVLD	36
+tr|A0A010YJI6|A0A010YJI6_9ACTN      ------------------------------------MGRTVGFVLGGGGVLGAVEVGMVR	24
+tr|A0A009T3H3|A0A009T3H3_ACIBA      ----------------------------------MTDFSRNALVVEGGGMRGAFTSGVLD	26
+tr|A0A011LWM7|A0A011LWM7_9PAST      --------------------------------------MKIGLVLEGGGLRGIFTAGVLD	22
+                                                                             .: : **.  .    *:: 
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      ALLEADLL-PDVITGTSGGALVAALVATRTDDELRQLLVPALAHRITACRETFWTWIPRW	479
+tr|A0A010RWV8|A0A010RWV8_PSEFL      RLLEDGRLAIEGVSATSAGAMNAAVLAYGMLQGGEAGARKAL--------HDFWYAV---	85
+tr|A0A010YJI6|A0A010YJI6_9ACTN      ALYEAGIH-PDLVVGTSIGALNGVVIAAVPPQE----AEERL--------TELWSST---	68
+tr|A0A009T3H3|A0A009T3H3_ACIBA      AFLQQRFNPFDLYVGVSSGSTNVANYLTGQQGR----T---L---------TFYIDH---	67
+tr|A0A011LWM7|A0A011LWM7_9PAST      VFLEENIH-IDGIIGVSAGALFGVNLPSKQKGR----A---L---------RYNKKY---	62
+                                     : :      :   ..* *:   .                 *                  
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      WRTGARFDSVDWAK-----------QCSWWTRGSMTFRE--AYERTGRILN---------	517
+tr|A0A010RWV8|A0A010RWV8_PSEFL      AQSAERYNPLRWTPWLKGTHSFGLDYSPMYTFADMALRIFSPYQFNRRNLSPLREVLERQ	145
+tr|A0A010YJI6|A0A010YJI6_9ACTN      AAKDV-FR-----------ANVARQVGQLVRSGTHAHT---AQPL-RALLAPLKD-----	107
+tr|A0A009T3H3|A0A009T3H3_ACIBA      SLRPE-F----------------IDYKRFFKGGDLLDLKWM-WEI-GEQEHPLDQ-----	103
+tr|A0A011LWM7|A0A011LWM7_9PAST      LHDKR-Y----------------MSISSLFTTGNIINRDFAFYEL-PFTLDPFDQ-----	99
+                                          :                         .                           
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      VS-------CV----PADPHSPTILCNYLTSP-DCVIWSAVLASAAVPGILNPVVLMMKQ	565
+tr|A0A010RWV8|A0A010RWV8_PSEFL      VDFAALRSQCPFHLYLCATNVETGKIRIFTGED--VCAEAVLASACVPTLF-QAITID--	200
+tr|A0A010YJI6|A0A010YJI6_9ACTN      LT----FEDLPTTFQCCAASIERAAERWFSEG---PLIDAVLASCAVPGLL-PPVKID--	157
+tr|A0A009T3H3|A0A009T3H3_ACIBA      QS----LFAKNPDFYMVLTHAKTGHAEYLRAGKD-NLLNALRASSSIPVLTRHPVDIM--	156
+tr|A0A011LWM7|A0A011LWM7_9PAST      ET----FQQSNTDFWVTVTNIETGEPEYVKIKNAFEQMEAFRATSAMPIVS-KIVEID--	152
+                                                              . .         .*. *:..:* :    : :   
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      RDGTLVPYSFGHKWKDGSLRTDIPIKALNLHFNVNFTIVSQVNPHINLFFFSSRGSVGHP	625
+tr|A0A010RWV8|A0A010RWV8_PSEFL      ----------GQNYWDGGYMGNPAIFPLIYHCNTRDVVIVHIN----------------P	234
+tr|A0A010YJI6|A0A010YJI6_9ACTN      ----------GEHYLDGGLVNSIPVSRA-IELGADQVFVLQVGRIER------------P	194
+tr|A0A009T3H3|A0A009T3H3_ACIBA      ----------GEPYFDGGVADALPVRWAAQQSGVKKLLVLRT----R------------P	190
+tr|A0A011LWM7|A0A011LWM7_9PAST      ----------GKKYLDGGISDSIPYQKL-QAMGYDKIIVVLT----R------------P	185
+                                              *. : **.              .    .:                    *
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      VTHRKGKGWRGGYVMSAVE--HYLKLDMTKWLKFIRHAELLPRPLGQDWSQLFLQTFSGT	683
+tr|A0A010RWV8|A0A010RWV8_PSEFL      LV-RPGVPITAAEILNRISEISF-------NSSLMRELRTIAFVT--DLIQQGKVDRNEM	284
+tr|A0A010YJI6|A0A010YJI6_9ACTN      LQ-VPTRPWEVAMVSFEIA----------RRHRFARDMASLPTNI-------------EV	230
+tr|A0A009T3H3|A0A009T3H3_ACIBA      KN-YFKASSRGDQFLAKYAFKHHYGFANSLRNRCARYNASVEFVR--SSNP-----EQQI	242
+tr|A0A011LWM7|A0A011LWM7_9PAST      LE-YRKKPSS--MWLFKWFYQKYPKLIERWENRYTEYNQAVEEVI--QLNE-----KQEI	235
+                                                                       .    :                   
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      ITVWPKTVPSDFVHILSDPDPPRLARMIHEGQQRGYPILKFVGNRLKIERLIEQGRRETR	743
+tr|A0A010RWV8|A0A010RWV8_PSEFL      KEMLIHSIKSDDA-------------MCALSVSS-----KYNADWDFLCRLRDTGRREAE	326
+tr|A0A010YJI6|A0A010YJI6_9ACTN      -HVLPTGLSSDTSG----PLAYRSFNRIEPRIES-----AYRASAAYLV---ESGLV---	274
+tr|A0A009T3H3|A0A009T3H3_ACIBA      LEVCPPPLKN-------------MAGRLTTNPK------KLRYSYEVGL---ETGLQAIE	280
+tr|A0A011LWM7|A0A011LWM7_9PAST      FVIRPSKT-M-------------KISRLEKNLN------RLQAMYDLGV---EDAKNALA	272
+                                      :                             .                   : .     
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      PWIRRGSIETIL-SEDDLRSLLISGNTDLEDETTDAEGETLLENEEDNEQAVIDEEEYEE	802
+tr|A0A010RWV8|A0A010RWV8_PSEFL      TWLTKNYRNIGERSSIDIRKEFL-------------------------------------	349
+tr|A0A010YJI6|A0A010YJI6_9ACTN      ------------------------------------------------------------	274
+tr|A0A009T3H3|A0A009T3H3_ACIBA      NWNAMK------------------------------------------------------	286
+tr|A0A011LWM7|A0A011LWM7_9PAST      GLRRYLSK----------------------------------------------------	280
+                                                                                                
+
+tr|A0A010RAG9|A0A010RAG9_9PEZI      EYEDEEGEEYEDEDGEGEVEEYRGGGKDELRG	834
+tr|A0A010RWV8|A0A010RWV8_PSEFL      --------------------------------	349
+tr|A0A010YJI6|A0A010YJI6_9ACTN      --------------------------------	274
+tr|A0A009T3H3|A0A009T3H3_ACIBA      --------------------------------	286
+tr|A0A011LWM7|A0A011LWM7_9PAST      --------------------------------	280
+                                                                    
